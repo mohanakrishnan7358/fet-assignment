@@ -1,0 +1,31 @@
+/* Custom CSS for Task Tracker App */
+
+/* Completed task styling */
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Card hover effect for better UX */
+.card:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+}
+
+/* Ensure mobile responsiveness (Bootstrap handles most, but custom tweaks) */
+@media (max-width: 576px) {
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+    .input-group {
+        flex-direction: column;
+    }
+    .input-group .btn {
+        margin-top: 0.5rem;
+    }
+}
+
+/* Alert custom styling if needed */
+.alert {
+    display: none; /* Hidden by default, shown via JS */
+}
